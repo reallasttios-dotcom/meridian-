@@ -1,0 +1,113 @@
+{
+    "warns": {
+        "1478270269285073018": {
+            "1408315352177447004": [
+                {
+                    "id": "30650592",
+                    "reason": "Legacy Warning",
+                    "timestamp": 0
+                },
+                {
+                    "id": "041a5583",
+                    "reason": "spam 5min",
+                    "mod_id": 811992185033326592,
+                    "timestamp": 1775913814
+                }
+            ],
+            "858624725642379285": [
+                {
+                    "id": "28548054",
+                    "reason": "Legacy Warning",
+                    "timestamp": 0
+                },
+                {
+                    "id": "569fce62",
+                    "reason": "Legacy Warning",
+                    "timestamp": 0
+                },
+                {
+                    "id": "ee9e83d2",
+                    "reason": "Legacy Warning",
+                    "timestamp": 0
+                },
+                {
+                    "id": "3fe743fd",
+                    "reason": "Legacy Warning",
+                    "timestamp": 0
+                }
+            ],
+            "1479456057347805205": [
+                {
+                    "id": "514d3791",
+                    "reason": "Legacy Warning",
+                    "timestamp": 0
+                }
+            ],
+            "969877800746123284": [],
+            "1377492933309108298": [
+                {
+                    "id": "9bbdf6a9",
+                    "reason": "Legacy Warning",
+                    "timestamp": 0
+                }
+            ],
+            "993320442293137560": [
+                {
+                    "id": "1a2507cf",
+                    "reason": "lesbophobia",
+                    "mod_id": 858624725642379285,
+                    "timestamp": 1775568456
+                },
+                {
+                    "id": "787819ab",
+                    "reason": "youre part of CJNG which is banned in the whole world",
+                    "mod_id": 1377492933309108298,
+                    "timestamp": 1775568475
+                }
+            ],
+            "1449276524099408012": [
+                {
+                    "id": "5db808a9",
+                    "reason": "Legacy Warning",
+                    "timestamp": 0
+                }
+            ],
+            "1451471753292288132": [
+                {
+                    "id": "6da4711c",
+                    "reason": "Legacy Warning",
+                    "timestamp": 0
+                },
+                {
+                    "id": "77e3af19",
+                    "reason": "Legacy Warning",
+                    "timestamp": 0
+                }
+            ],
+            "1382076250658701453": [
+                {
+                    "id": "43d05e39",
+                    "reason": "no hard r",
+                    "mod_id": 1377492933309108298,
+                    "timestamp": 1775633269
+                },
+                {
+                    "id": "1ce0cf02",
+                    "reason": "dead threats + ur harmless",
+                    "mod_id": 1377492933309108298,
+                    "timestamp": 1775633322
+                },
+                {
+                    "id": "bb8aea70",
+                    "reason": "suicide typa shit",
+                    "mod_id": 1377492933309108298,
+                    "timestamp": 1775633409
+                }
+            ]
+        }
+    },
+    "muteroles": {
+        "1478270269285073018": 1478270269347991576
+    },
+    "hardmutes": {}
+}
